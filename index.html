@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+body {
+    background-color: #F8FAFC;
+    color: #1E293B;
+    overflow-x: hidden;
+}
+.navbar .nav-link{
+    color: #E2E8F0;
+    transition:color 0.3s ease;
+}
+
+.navbar .nav-link:hover{
+    color:#38BDF8;
+}
+.custom-navbar{
+    background: #111827;
+    border-bottom: 1px solid #1F2937;
+}
+.about-section{
+    text-align: center;
+    background: linear-gradient(to right, #EFF6FF, #F5F3FF);
+    border-radius: 12px;
+    padding: 80px 20px;
+ }
+
+.about-section h2{
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom:  20px;
+} 
+.highlight-name {
+    color: #38BDF8;
+    background: linear-gradient(to right, #38BDF8, #A78BFA);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.about-section p{
+    max-width: 700px;
+margin: 0 auto;
+    color: #64748B;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.education-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.education-card{
+    background-color:#FFFFFF ;
+    border-radius:12px;
+    padding: 20px;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+    overflow: hidden;
+}
+.education-card:hover{
+transform: translateY(-10px);
+box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.skill-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+.skill-card .card-title {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.project-card{
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    border: 1px solid #E2E8F0;
+    overflow: hidden;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.project-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.project-card .card-title {
+    color: #1E293B;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.project-card .card-text{
+    color: #64748B;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.contact-section{
+    padding: 60px 20px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    margin-top: 40px;
+}
+.contact-section h4 {
+    color: #2563EB;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.contact-section .form-control {
+padding: 12px;
+border-radius: 8px;
+border: 1px solid #CBD5E1;
+font-size: 16px;
+}
+.contact-section .form-control:focus {
+border-color: #2563EB;
+box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+.contact-btn{
+ background-color: #2563EB;
+border: none;
+ padding: 12px 24px;
+ border-radius: 8px;
+ font-weight: 600;
+ transition: 0.3s ease;
+}
+.contact-btn:hover{
+     background-color: #1D4ED8;
+ transform: translateY(-2px);
+ box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+.custom-footer {
+ background-color: #111827;
+ color: #E2E8F0;
+ padding: 30px 20px;
+}
+.custom-footer a{
+    color: #38BDF8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.custom-footer a:hover{
+ color: #A78BFA;
+}
+.section-spacing {
+    padding-top: 40px;
+    padding-bottom: 40px;
+} 
+@media (max-width: 576px) {
+    .about-section h2 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        padding: 50px 15px;
+    }
+
+    .about-section p {
+        font-size: 16px;
+    }
+}  
+    </style>
+</head>
+<body>
+<!-- <h1 class="display-1 text-primary text-center fw-bold">My Portfolio</h1> -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar text-light">
+    <div class="container">
+        <a class="navbar-brand text-white" href="#myNav">My Portfolio</a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse"
+        data-bs-target="#myNav"><span class="navbar-toggler-icon"></span>
+        </button>
+    <div class="collapse navbar-collapse" id="myNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="#myNav">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+            </li>
+        </ul>
+    </div>
+    </div>
+</nav>  
+<!-- about me section-->
+<div class="container text-center about-section" id="about">
+<h2 class="display-2 m-3 fw-bold">Hi, i'm <span class="highlight-name">Leela Nagendra</span></h2>
+<p>I am a passionate aspiring developer interested in web development, 
+Python, and artificial intelligence. I enjoy learning new technologies, building projects, and improving my problem-solving skills. My goal is to become a skilled software developer and create meaningful applications.</p>
+</div>
+<!-- - Degree: M.Tech / B.Tech
+- Specialization or branch
+- College or university name
+- Year of completion (or expected year) -->
+<section  class="container">
+    <h2 class="display-4 text-center fw-bold mt-5 mb-5">My Education</h2>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card education-card">
+                <img class="card-img-top" src="au.png" alt="Andhra university college of engineering">
+                <div class="card-body text-center">
+                    <h4 class="card-title display-5">Master of Technology (M.Tech)</h4>
+                    <p class="card-text">Computer Science and Technology<br>Andhra university college of engineering<br>2025-2027</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card text-center education-card">
+                <img src="raghucollege.jpg" alt="Raghu Institute of Technology" class="card-img-top">
+                <div class="card-body">
+                    <h4 class="card-title display-5">Bachelor of Technology (B.Tech)</h4>
+                    <p class="card-text">Computer Science and Engineering<br>Raghu Institute of Technology<br>2021-2025</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container section-spacing" id="skills">
+    <h2 class="display-4 text-center mb-5 fw-bold">My Skills</h2>
+    <div class="row g-4">
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                alt="html" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">HTML</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100"> 
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                class="card-img-top mt-3" alt="CSS" style="height: 120px; object-fit: contain;">
+                <div class="card-body">
+                    <h5 class="card-title text-center text-primary">CSS</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                alt="Bootstrap" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">Bootstrap</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                alt="Python" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">Python</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
+                alt="Machine Learning" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">Machine Learning</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                alt="Git" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">Git</h5>
+                </div>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="card skill-card w-100">
+                <img class="card-img-top mt-3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                alt="GitHub" style="height: 120px; object-fit: contain;">
+                <div class="card-body text-center">
+                    <h5 class="card-title text-primary">GitHub</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- projects cards-->
+<div class="container section-spacing" id="projects">
+    <h2 class="display-4 fw-bold text-center mb-5 ">Projects</h2>
+    <div class="row g-4">
+        <div class="col-12 col-md-6">
+            <div class="card project-card">
+                <img src="chatbot_photo.png" alt="Pubg Gaming Assistant" class="card-img-top" 
+                style="height: 200px; object-fit: cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title  text-center">PUBG Gaming Assistant</h5>
+                    <p class="card-text">An interactive gaming assistant chatbot designed to help PUBG players with game-related information, tips, strategies, controls, and frequently asked questions. Built using HTML, CSS, and JavaScript with a simple and user-friendly interface.</p>
+                    <span class="badge bg-dark">HTML</span>
+                    <span class="badge bg-info">CSS</span>
+                    <span class="badge bg-warning">JS</span>
+                    <span class="badge bg-primary">python</span>
+                    <br>
+                    <a href="https://github.com/Nani186282/GamingChatBot/tree/frontend-only" target="_blank" class="btn btn-primary mt-3" rel="noopener noreferrer">View Project</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6">
+            <div class="card project-card">
+                <img src="flood_segmentation.png" alt="Segnet Based Flood Segmentation" class="card-img-top" 
+                    style="height: 200px; object-fit: cover;">
+                <div class="card-body text-center">
+                    <h5 class="card-title  text-center">SegNet-Based Flood Image Segmentation</h5>
+                    <p class="card-text">A deep learning-based image segmentation project that uses the SegNet architecture to classify images at the pixel level. It performs semantic segmentation by identifying different objects and regions within an image.</p>
+                    <span class="badge bg-primary">TensorFlow</span>
+                    <span class="badge bg-success">Deep Learning</span>
+                    <span class="badge bg-dark">OpenCV</span>
+                    <span class="badge bg-info">python</span>
+                    <span class="badge bg-warning">CNN</span>
+                    <br>
+                    <a href="https://github.com/Nani186282/segnet-flood-segmentation" target="_blank" class="btn btn-primary mt-3" rel="noopener noreferrer">View Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Contact Section -->
+<section id="contact"  class="contact-section" >
+
+    <!-- Section Heading -->
+    <h2 class="display-4 fw-bold text-center mt-4 mb-4">Contact Me</h2>
+
+    <div class="container">
+        <div class="row g-4">
+            <!-- Left Column: Contact Information -->
+            <div class="col-md-6">
+                <h4>Get in Touch</h4>
+
+                <p>Email: leelanagendrab@gmail.com</p>
+
+                <p>GitHub: 
+                    <a href="https://github.com/Nani186282" target="_blank" style="text-decoration: none;">My GitHub</a>
+                </p>
+
+                <p>LinkedIn:
+                    <a href="#" style="text-decoration: none;">My LinkedIn</a>
+                </p>
+            </div>
+
+            <!-- Right Column: Contact Form -->
+            <div class="col-md-6">
+                <h4 class="fw-bold">Send Me a Message</h4>
+
+                <form>
+
+                    <!-- Name -->
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input id="name" class="form-control" required type="text" placeholder="Enter your name">
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input id="email" class="form-control" type="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="mb-3">
+                        <label for="message" class="form-label mt-3">Message</label>
+                        <textarea id="message" class="form-control mb-4" placeholder="Write your message" rows="4"></textarea>
+                    </div>
+
+                    <button class="btn btn-primary contact-btn w-100" type="submit">Send Message</button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<footer class="container-fluid mt-3 py-4 text-center custom-footer">
+    <h2 class="display-2">Botta Leela Nagendra</h2>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    <a class="me-3" href="https://github.com/Nani186282" target="_blank">GitHub</a>
+    <a class="me-3" href="#">LinkedIn</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
